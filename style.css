@@ -1,0 +1,109 @@
+/* Custom Styling & Craft Details */
+
+/* Quiet, text-first experience and project lists */
+.section-heading {
+  margin-bottom: .8rem;
+  padding-bottom: .55rem;
+  border-bottom: 1px solid #27272a;
+}
+.section-heading h2 {
+  margin: 0;
+  color: #a1a1aa;
+  font: 400 12px 'JetBrains Mono', monospace;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.section-heading h2 span { color: #f59e0b; }
+.minimal-section-copy { max-width: 600px; margin: 0; color: #a1a1aa; font-size: 12px; line-height: 1.8; }
+.experience-row { display: flex; align-items: flex-start; gap: 11px; padding: 8px 0 0; }
+.experience-logo { width: 30px; height: 30px; flex: 0 0 30px; display: grid; place-items: center; overflow: hidden; border-radius: 7px; background: white; }
+.experience-logo img { width: 100%; height: 100%; object-fit: contain; padding: 2px; }
+.experience-copy { min-width: 0; flex: 1; }
+.experience-title-line { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.experience-title-line h3, .project-row h3 { margin: 0; color: #f4f4f5; font-size: 14px; font-weight: 500; }
+.experience-title-line > span { flex: 0 0 auto; color: #a1a1aa; font: 10px 'JetBrains Mono', monospace; }
+.experience-role { margin: 3px 0 0; color: #d4d4d8; font-size: 12px; }
+.experience-role span { color: #a1a1aa; }
+.experience-description { margin: 6px 0 0; color: #a1a1aa; font-size: 11px; line-height: 1.6; }
+.projects-list { border-top: 1px solid #27272a; }
+.project-row { padding: 12px 0 13px; border-bottom: 1px solid #27272a; }
+.project-row-main { display: grid; grid-template-columns: 220px minmax(0, 1fr); align-items: baseline; gap: 14px; }
+.project-row h3 { flex: 0 0 auto; font-size: 15px; }
+.project-row-main p { margin: 0; width: 100%; max-width: 390px; color: #a1a1aa; font-size: 11px; line-height: 1.55; }
+.project-row-meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 7px; color: #85858e; font: 10px 'JetBrains Mono', monospace; }
+.project-links { display: flex; align-items: center; gap: 11px; flex: 0 0 auto; }
+.project-row-meta a { display: inline-flex; align-items: center; gap: 3px; flex: 0 0 auto; color: #d4a254; text-decoration: none; }
+.project-row-meta a:hover { color: #f6c778; }
+.project-row-meta svg { width: 11px; height: 11px; }
+html:not(.dark) .section-heading { border-color: #e7e2d9; }
+html:not(.dark) .section-heading h2 { color: #6b6762; }
+html:not(.dark) .minimal-section-copy { color: #6b6762; }
+html:not(.dark) .experience-title-line h3, html:not(.dark) .project-row h3 { color: #1a1918; }
+html:not(.dark) .experience-title-line > span, html:not(.dark) .experience-role span, html:not(.dark) .experience-description, html:not(.dark) .project-row-main p { color: #6b6762; }
+html:not(.dark) .experience-role { color: #3f3b37; }
+html:not(.dark) .projects-list, html:not(.dark) .project-row { border-color: #e7e2d9; }
+html:not(.dark) .project-row-meta { color: #77716b; }
+@media (max-width: 540px) {
+  .experience-title-line { align-items: flex-start; flex-direction: column; gap: 4px; }
+  .project-row-main { grid-template-columns: minmax(0, 1fr); align-items: start; gap: 4px; }
+  .project-row-main p { max-width: none; }
+  .project-row-meta { align-items: flex-start; flex-direction: column; gap: 6px; }
+}
+.tech-list { margin: 0; padding: 0; list-style: none; color: #a1a1aa; font: 400 13px/1.9 'Inter', sans-serif; }
+.tech-list li { display: inline; white-space: nowrap; }
+.tech-list li:not(:last-child)::after { content: '·'; display: inline-block; margin: 0 11px; color: #71717a; }
+html:not(.dark) .tech-list { color: #6b6762; }
+html:not(.dark) .tech-list li:not(:last-child)::after { color: #aaa39b; }
+.game-panel { box-sizing: border-box; width: 100%; max-width: 288px; padding: 18px; border-radius: 18px; }
+.game-panel > .flex.items-center.justify-between:first-child { margin-bottom: 9px; }
+.game-title { font-size: 12px; }
+.game-stats { font-size: 10.5px; }
+.game-progress { margin-bottom: 18px; }
+.bug-grid { width: 204px; max-width: 100%; gap: 12px; margin-bottom: 18px; }
+.bug-hole { width: 60px; height: 60px; }
+.game-controls { gap: 9px; padding-top: 9px; font-size: 9px; }
+.game-controls > div { gap: 6px; }
+.game-controls button { padding: 5px 10px; font-size: 10px; }
+.game-share svg { width: 11px; height: 11px; }
+#bug-status { font-size: 8.25px; }
+@media (max-width: 540px) {
+  .bug-grid { width: 165px; gap: 10.5px; }
+  .bug-hole { width: 48px; height: 48px; }
+}
+
+/* Banner Retro Graphic & Scanline Texture */
+.banner-art {
+  background-image: url('https://media1.tenor.com/m/bigL6YIwvNIAAAAC/uff-ronaldo.gif');
+  background-size: cover;
+  background-position: center 35%;
+}
+
+.scanline-overlay {
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%, 
+    rgba(0, 0, 0, 0.25) 50%
+  ), linear-gradient(
+    90deg,
+    rgba(255, 0, 0, 0.03),
+    rgba(0, 255, 0, 0.01),
+    rgba(0, 0, 255, 0.03)
+  );
+  background-size: 100% 4px, 6px 100%;
+}
+
+/* View Transitions Circular Wipe (inspired by Arjun Ingole) */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+/* Squash the Bug Miss Animation */
+@keyframes shakeMiss {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-3px); }
+  75% { transform: translateX(3px); }
+}
+.shake-miss {
+  animation: shakeMiss 0.2s ease-in-out;
+}
